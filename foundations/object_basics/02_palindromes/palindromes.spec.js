@@ -16,13 +16,13 @@ describe('palindromes', () => {
   test('ignores punctuation', () => {
     expect(palindromes('racecar!')).toBe(true);
   });
-  test.skip('is case insensitive', () => {
+  test('is case insensitive', () => {
     expect(palindromes('Racecar!')).toBe(true);
   });
-  test.skip('detects non-palindromes', () => {
+  test('detects non-palindromes', () => {
     expect(palindromes('ZZZZ car, a man, a maracaz.')).toBe(false);
   });
-  test.skip('detects non-palindromes with numbers', () => {
+  test('detects non-palindromes with numbers', () => {
     expect(palindromes('r3ace3car')).toBe(false);
   });
 });
