@@ -15,9 +15,9 @@ const fibonacci = function(countArg) {
     let secondPrev = 0;
 
     for (let i = 2; i <= count; i++) {
-        let current = firstPrev + secondPrev; // starting the accumulated value with the first number
-        secondPrev = firstPrev; // incrementing the next value to sum with the previous one
-        firstPrev = current; // updating the value of the number so far with the sum of the previous ones
+        let current = firstPrev + secondPrev; // starting the accumulated value with the first numbers
+        secondPrev = firstPrev; // setting the next value to the previous one for 2nd pass
+        firstPrev = current; // updating the value of the latest number with the sum of the previous ones
     }
 
     return firstPrev;
